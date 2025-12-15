@@ -17,17 +17,17 @@ def find_zeros(combo):
 
 
         #part two
-        if new_dial >100:
+        if new_dial >= 100:
             times_zeroed += math.floor(new_dial/100)
-        if new_dial < 0:
+        if new_dial <= 0:
             if now != 0:
                 times_zeroed += 1
             times_zeroed += math.floor(abs(new_dial/100))
 
         #/part two
         now = new_dial % 100
-        if now == 0:
-            times_zeroed += 1
+        #if now == 0:
+        #    times_zeroed += 1
     return times_zeroed
 
 my_zeroed = find_zeros(my_combo)
